@@ -1,0 +1,6 @@
+{
+  "cmake.sourceDirectory": "${workspaceFolder}",
+  "idf.currentSetup": "/home/doa/.espressif/v6.1/esp-idf",
+  "idf.buildPath": "${workspaceFolder}/build/reader-full",
+  "cmake.buildDirectory": "${workspaceFolder}/build/reader-full"
+}

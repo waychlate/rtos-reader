@@ -1,0 +1,19 @@
+menu "Reader display"
+    config READER_DISPLAY_BRINGUP
+        bool "Run one display-only pattern on boot (remove SD card first)"
+        default n
+        help
+            Opt-in T02 hardware check. Remove the SD card before enabling:
+            until T04 initializes SD into SPI mode, deselecting its CS alone
+            is not sufficient to guarantee safe shared-bus traffic.
+            Configure all required board pins first. Does one full refresh,
+            sleeps the panel, frees resources and deletes the display task.
+    config READER_DISPLAY_SPI_HZ
+        int "Display SPI clock (Hz)"
+        range 100000 10000000
+        default 2000000
+    config READER_DISPLAY_BUSY_TIMEOUT_MS
+        int "BUSY deassert timeout (milliseconds)"
+        range 1000 60000
+        default 10000
+endmenu

@@ -1,0 +1,19 @@
+{
+  "freetype": {
+    "version": "2.13.3",
+    "archive_sha256": "bc5c898e4756d373e0d991bab053036c5eb2aa7c0d5c67e8662ddc6da40c4103"
+  },
+  "pngle": {
+    "version": "1.1.0",
+    "archive_sha256": "ebdd8254445b07d59ca8cceafe49d2dfd71f5f57f2440d351f3006e134a5d5b6"
+  },
+  "miniz": {
+    "version": "3.0.2",
+    "archive_sha256": "c4b4c25a4eb81883448ff8924e6dba95c800094a198dc9ce66a292ac2ef8e018"
+  },
+  "esp_jpeg": {
+    "version": "1.3.1",
+    "source": "local Espressif component cache; tjpgd only",
+    "changes": "portable fixed configuration"
+  }
+}

@@ -1,0 +1,7 @@
+/* Project configuration for vendored TJpgDec (esp_jpeg 1.3.1). */
+#define JD_SZBUF 512
+#define JD_FORMAT 0
+#define JD_USE_SCALE 1
+#define JD_TBLCLIP 0
+#define JD_FASTDECODE 0
+#define JD_DEFAULT_HUFFMAN 0

@@ -1,0 +1,62 @@
+menu "Reader board"
+    comment "Use ESP32 GPIO numbers, not XIAO D-labels. -1 leaves a pin unset."
+    comment "GPIO18/19 are reserved for USB. GPIO2/8/9 have boot strapping constraints."
+
+    config READER_PIN_SPI_SCLK
+        int "Shared SPI clock GPIO"
+        range -1 21
+        default -1
+
+    config READER_PIN_SPI_MOSI
+        int "Shared SPI MOSI GPIO"
+        range -1 21
+        default -1
+
+    config READER_PIN_SPI_MISO
+        int "Shared SPI MISO GPIO"
+        range -1 21
+        default -1
+
+    config READER_PIN_DISPLAY_CS
+        int "Display chip select GPIO"
+        range -1 21
+        default -1
+
+    config READER_PIN_DISPLAY_DC
+        int "Display data/command GPIO"
+        range -1 21
+        default -1
+
+    config READER_PIN_DISPLAY_RESET
+        int "Display reset GPIO"
+        range -1 21
+        default -1
+
+    config READER_PIN_DISPLAY_BUSY
+        int "Display BUSY GPIO"
+        range -1 21
+        default -1
+
+    config READER_PIN_SD_CS
+        int "SD chip select GPIO"
+        range -1 21
+        default -1
+
+    config READER_PIN_BUTTON_LEFT
+        int "Left button GPIO (-1 on both for serial input)"
+        range -1 21
+        default -1
+
+    config READER_PIN_BUTTON_RIGHT
+        int "Right button GPIO (-1 on both for serial input)"
+        range -1 21
+        default -1
+
+    config READER_PIN_DISPLAY_POWER
+        int "Display power GPIO (-1 if PWR is held high externally)"
+        range -1 21
+        default -1
+        help
+            Optional active-high HAT PWR signal. If unset, PWR must be held
+            high externally; leaving it floating is not supported.
+endmenu
